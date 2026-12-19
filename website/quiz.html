@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Викторина по сырам: угадайте сыр по происхождению и вкусу.">
+  <title>Викторина · Сырный атлас</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Сырный атлас</a>
+      <nav class="nav" aria-label="Разделы сайта">
+        <a href="index.html">Сыры</a>
+        <a href="quiz.html" class="active" aria-current="page">Викторина</a>
+        <a href="pairs.html">Тарелка</a>
+        <a href="about.html">О проекте</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" title="Переключить тему">
+          🌙 Тёмная
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="quiz wrap">
+      <h1 class="page-title">Угадайте сыр</h1>
+      <p class="section-lead">Какой сыр родом из указанной местности? Подсказкой будут вкус и средний балл.</p>
+      <div id="cheese-of-day" class="cheese-of-day" aria-live="polite"></div>
+      <div id="quiz-card" class="quiz-card" aria-live="polite"></div>
+      <div id="quiz-options" class="quiz-options"></div>
+      <p id="quiz-feedback" class="quiz-feedback"></p>
+      <button id="quiz-next" class="btn" type="button" hidden>Следующий сыр</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Сырный атлас · сделано с любовью к сыру</div>
+  </footer>
+
+  <script src="cheeses-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

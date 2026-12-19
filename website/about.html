@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="О проекте «Сырный атлас».">
+  <title>О проекте · Сырный атлас</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Сырный атлас</a>
+      <nav class="nav" aria-label="Разделы сайта">
+        <a href="index.html">Сыры</a>
+        <a href="quiz.html">Викторина</a>
+        <a href="pairs.html">Тарелка</a>
+        <a href="about.html" class="active" aria-current="page">О проекте</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" title="Переключить тему">
+          🌙 Тёмная
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="about wrap">
+      <h1 class="page-title">О проекте</h1>
+      <p>Сырный атлас — растущий справочник, где каждый сыр рассказывает свою историю. Все тексты собраны в одном месте, а клик по сыру «находит» его биографию без перезагрузки страницы.</p>
+      <p>Коллекция пополняется: если какого-то сыра нет, он появится в следующем обновлении.</p>
+
+      <h2>Разделы</h2>
+      <ul class="about-list">
+        <li><a href="index.html">Сыры</a> — 100 сыров с поиском, фильтрами по стране, молоку и типу, избранным и оценками.</li>
+        <li><a href="quiz.html">Викторина</a> — угадайте сыр по его происхождению и вкусу.</li>
+        <li><a href="pairs.html">Тарелка</a> — готовые сырные тарелки под повод и сравнение двух сыров.</li>
+      </ul>
+
+      <h2>Советы</h2>
+      <ul class="about-list">
+        <li>Избранное, оценки и выбранная тема сохраняются в вашем браузере.</li>
+        <li>Ссылкой на конкретный сыр можно поделиться: адрес вида <code>index.html#brie</code> сразу откроет его биографию.</li>
+        <li>Кнопка «Печать» в биографии сыра сохраняет её в PDF.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Сырный атлас · сделано с любовью к сыру</div>
+  </footer>
+
+  <script src="cheeses-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

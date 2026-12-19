@@ -1,0 +1,6 @@
+# Зависимости сервера
+node_modules/
+
+# База данных SQLite (создаётся сервером)
+server/cheese.db*
+server/data.json

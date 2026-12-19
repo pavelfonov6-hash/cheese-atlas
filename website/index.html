@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сырный атлас: нажмите на сыр и узнайте его биографию - происхождение, молоко, вкус и историю.">
+  <title>Сыры · Сырный атлас</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Сырный атлас</a>
+      <nav class="nav" aria-label="Разделы сайта">
+        <a href="index.html" class="active" aria-current="page">Сыры</a>
+        <a href="quiz.html">Викторина</a>
+        <a href="pairs.html">Тарелка</a>
+        <a href="about.html">О проекте</a>
+      </nav>
+      <div class="header-actions">
+        <button id="favorites-toggle" class="icon-btn" type="button" aria-pressed="false" title="Показать только избранное">
+          ♥ Избранное (<span id="fav-count">0</span>)
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" title="Переключить тему">
+          🌙 Тёмная
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h1>Сырный атлас</h1>
+      <p class="lead">Нажмите на сыр — и узнаете его биографию: откуда он родом, из какого молока сделан, как созревает и чем знаменит. В атласе уже <strong id="cheese-count">100</strong> сыров со всего мира.</p>
+
+      <div id="cheese-of-day" class="cheese-of-day" aria-live="polite"></div>
+
+      <label class="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Найти сыр по названию, стране или молоку…" autocomplete="off">
+      </label>
+
+      <div id="filters" class="filters" aria-label="Фильтры">
+        <div class="filter-group" data-group="country">
+          <span class="filter-title">Страна</span>
+          <div class="chips" id="chips-country"></div>
+        </div>
+        <div class="filter-group" data-group="milk">
+          <span class="filter-title">Молоко</span>
+          <div class="chips" id="chips-milk"></div>
+        </div>
+        <div class="filter-group" data-group="type">
+          <span class="filter-title">Тип</span>
+          <div class="chips" id="chips-type"></div>
+        </div>
+        <button id="filters-reset" class="filter-reset" type="button" hidden>Сбросить фильтры</button>
+      </div>
+    </section>
+
+    <section id="cheeses" class="wrap">
+      <details class="ratings-panel">
+        <summary>Оценки людей - кто сколько баллов поставил</summary>
+        <div id="ratings-board" class="ratings-board"></div>
+      </details>
+      <div id="cheese-grid" class="grid" aria-live="polite"></div>
+      <p id="empty-message" class="empty" hidden>Ничего не найдено. Попробуйте другое название или сбросьте фильтры.</p>
+    </section>
+
+    <section id="detail" class="detail wrap" hidden aria-live="polite">
+      <article class="detail-card">
+        <header class="detail-head">
+          <div id="detail-art" class="detail-art" aria-hidden="true"></div>
+          <div class="detail-title">
+            <p id="detail-origin" class="eyebrow"></p>
+            <h2 id="detail-name"></h2>
+            <p id="detail-taste" class="detail-taste"></p>
+            <div id="detail-chips" class="chips"></div>
+          </div>
+          <div class="detail-actions">
+            <button id="detail-fav" class="icon-btn" type="button" aria-pressed="false">♡ В избранное</button>
+            <button id="detail-share" class="icon-btn" type="button">Ссылка</button>
+            <button id="detail-print" class="icon-btn" type="button">Печать</button>
+            <button id="detail-close" class="close" type="button" aria-label="Закрыть биографию">×</button>
+          </div>
+        </header>
+        <div id="detail-story" class="detail-story"></div>
+        <h3>Интересные факты</h3>
+        <ul id="detail-facts" class="facts"></ul>
+        <p id="detail-pairs" class="pairs"></p>
+        <div id="detail-rating" class="rating" aria-live="polite"></div>
+        <h3>Похожие сыры</h3>
+        <div id="detail-similar" class="similar"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Сырный атлас · сделано с любовью к сыру</div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="cheeses-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

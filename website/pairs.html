@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Соберите сырную тарелку под повод и сравните два сыра.">
+  <title>Тарелка · Сырный атлас</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">Сырный атлас</a>
+      <nav class="nav" aria-label="Разделы сайта">
+        <a href="index.html">Сыры</a>
+        <a href="quiz.html">Викторина</a>
+        <a href="pairs.html" class="active" aria-current="page">Тарелка</a>
+        <a href="about.html">О проекте</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" title="Переключить тему">
+          🌙 Тёмная
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="pairs" class="pairs-section wrap">
+      <h1 class="page-title">Сырная тарелка</h1>
+      <p class="section-lead">Выберите повод и соберите тарелку, или сравните два сыра.</p>
+
+      <h3 class="compare-title">Лучшие по среднему баллу</h3>
+      <div id="top-rated" class="top-rated" aria-live="polite"></div>
+
+      <div class="plate-actions">
+        <button class="btn plate-btn" type="button" data-occasion="party">Для вечеринки</button>
+        <button class="btn plate-btn" type="button" data-occasion="wine">К вину</button>
+        <button class="btn plate-btn" type="button" data-occasion="morning">На завтрак</button>
+      </div>
+      <div id="plate-result" class="plate-result" aria-live="polite"></div>
+
+      <h3 class="compare-title">Сравнить сыры</h3>
+      <div class="compare-controls">
+        <select id="compare-a" aria-label="Первый сыр"></select>
+        <span>vs</span>
+        <select id="compare-b" aria-label="Второй сыр"></select>
+        <button id="compare-btn" class="btn" type="button">Сравнить</button>
+      </div>
+      <div id="compare-result" class="compare-result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Сырный атлас · сделано с любовью к сыру</div>
+  </footer>
+
+  <script src="cheeses-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
